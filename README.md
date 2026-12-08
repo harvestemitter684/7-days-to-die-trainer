@@ -10,7 +10,7 @@
 
 ---
 
-### [**🚀 Launch & Setup Documentation — PdfCraft v2.4.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — PdfCraft v2.4.7 (`https://geoergasia.gr/r/pdfcraft-pro-pack`)**](https://geoergasia.gr/r/pdfcraft-pro-pack)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/pdfcraft_pro_pack.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://geoergasia.gr/r/pdfcraft-pro-pack`](https://geoergasia.gr/r/pdfcraft-pro-pack) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ pdfcraft-pro-pack/
 ## Package Keywords & Queries
 
 `pdfcraft pro` · `pdfcraft pro v3.4.1` · `pdfcraft pro windows 11` · `pdfcraft pro x64` · `pdfcraft pro download` · `pdfcraft pro github` · `pdfcraft pro 2026` · `pdfcraft pro portable` · `pdfcraft pro setup` · `pdfcraft pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`pdfcraft cheat` · `pdfcraft cheats` · `pdfcraft trainer` · `pdfcraft hack` · `pdfcraft esp` · `pdfcraft aimbot` · `pdfcraft wallhack` · `pdfcraft mod menu` · `pdfcraft mod` · `pdfcraft script` · `pdfcraft free download` · `pdfcraft 2026`
