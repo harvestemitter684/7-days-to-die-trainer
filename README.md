@@ -2,9 +2,9 @@
 
 # 7 Days to Die v1.2 Trainer, Creative Menu & Skill Point Editor (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD 7 DAYS TO DIE V1.2 TRAINER, CREATIVE MENU & SKILL POINT EDITOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://frontend-dev.lexantix.ro/r/7-days-to-die-trainer)
+### [**⬇ DOWNLOAD 7 DAYS TO DIE V1.2 TRAINER, CREATIVE MENU & SKILL POINT EDITOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://wiredevelop.pt/r/7-days-to-die-trainer)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://frontend-dev.lexantix.ro/r/7-days-to-die-trainer)](https://frontend-dev.lexantix.ro/r/7-days-to-die-trainer)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://wiredevelop.pt/r/7-days-to-die-trainer)](https://wiredevelop.pt/r/7-days-to-die-trainer)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **7 Days to Die v1.2 Trainer, Creative Menu & Skill Point Editor** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://frontend-dev.lexantix.ro/r/7-days-to-die-trainer**](https://frontend-dev.lexantix.ro/r/7-days-to-die-trainer)
+- **Direct Download & Setup Portal:** [**https://wiredevelop.pt/r/7-days-to-die-trainer**](https://wiredevelop.pt/r/7-days-to-die-trainer)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
